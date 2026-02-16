@@ -1,0 +1,6 @@
+@IdempotencyDemo_HostAddress = http://localhost:5190
+
+GET {{IdempotencyDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
